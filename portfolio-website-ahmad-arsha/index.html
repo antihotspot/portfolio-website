@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070B16" />
+
+  <!-- Primary Meta Tags -->
+  <title>Ahmad Arsha Albar — IT Support & Web Developer</title>
+  <meta name="title" content="Ahmad Arsha Albar — IT Support & Web Developer" />
+  <meta name="description" content="Portfolio profesional Ahmad Arsha Albar, Fresh Graduate Teknik Informatika UIN Malang. IT Support, Technical Support, Helpdesk, dan Junior Web Developer." />
+  <meta name="keywords" content="Ahmad Arsha Albar, IT Support, Technical Support, Helpdesk, Web Developer, System Administrator, Fresh Graduate, Teknik Informatika, Portfolio" />
+  <meta name="author" content="Ahmad Arsha Albar" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ahmad Arsha Albar — IT Support & Web Developer" />
+  <meta property="og:description" content="Building Reliable Systems, Solving Problems, Creating Better Digital Experiences." />
+  <meta property="og:image" content="images/profile.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ahmad Arsha Albar — IT Support & Web Developer" />
+  <meta name="twitter:description" content="Building Reliable Systems, Solving Problems, Creating Better Digital Experiences." />
+  <meta name="twitter:image" content="images/profile.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmad Arsha Albar",
+    "jobTitle": "IT Support & Web Developer",
+    "email": "mailto:albar2569@gmail.com",
+    "telephone": "+62895336357120",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mojokerto",
+      "addressRegion": "Jawa Timur",
+      "addressCountry": "ID"
+    },
+    "alumniOf": "UIN Maulana Malik Ibrahim Malang",
+    "knowsAbout": ["IT Support", "Technical Support", "Web Development", "Database Management", "Networking"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ CURSOR GLOW ============ -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">AA<span>.</span></div>
+      <div class="loader-typing" id="loaderTyping"></div>
+      <div class="loader-bar"><span id="loaderBarFill"></span></div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- ============ SCROLL PROGRESS ============ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ ANIMATED BACKGROUND ============ -->
+  <div class="bg-scene" aria-hidden="true">
+    <canvas id="particles"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Navigasi utama">
+      <a href="#home" class="nav-logo">Arsha<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="documents/CV-Ahmad-Arsha-Albar.pdf" download class="btn btn-sm btn-primary nav-cv">
+        <i class="fa-solid fa-download" aria-hidden="true"></i> CV
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow" data-aos="fade-up"><span class="ping"></span> Available for new opportunities</p>
+          <h1 class="hero-name" data-aos="fade-up" data-aos-delay="80">
+            Ahmad Arsha <span class="gradient-text">Albar</span>
+          </h1>
+          <h2 class="hero-headline" data-aos="fade-up" data-aos-delay="140">
+            <span id="typed"></span>
+          </h2>
+          <p class="hero-desc" data-aos="fade-up" data-aos-delay="200">
+            Fresh Graduate Teknik Informatika UIN Malang. Building Reliable Systems,
+            Solving Problems, Creating Better Digital Experiences.
+          </p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="260">
+            <a href="documents/CV-Ahmad-Arsha-Albar.pdf" download class="btn btn-primary">
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#projects" class="btn btn-ghost">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> View Projects
+            </a>
+          </div>
+          <div class="hero-socials" data-aos="fade-up" data-aos-delay="320">
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:albar2569@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Portfolio"><i class="fa-solid fa-globe"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos="zoom-in" data-aos-delay="200">
+          <div class="hero-photo tilt">
+            <div class="hero-photo-ring"></div>
+            <img src="images/profile.png" alt="Foto profil Ahmad Arsha Albar" width="420" height="520" />
+            <div class="hero-badge hero-badge-1"><i class="fa-solid fa-headset"></i> IT Support</div>
+            <div class="hero-badge hero-badge-2"><i class="fa-solid fa-code"></i> Web Dev</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll ke bawah">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">01 — About</span>
+          <h2 class="section-title">Tentang <span class="gradient-text">Saya</span></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text" data-aos="fade-right">
+            <p>
+              Saya seorang <strong>Fresh Graduate Teknik Informatika</strong> dari UIN Maulana Malik
+              Ibrahim Malang dengan IPK <strong>3.62/4.00</strong>. Saya memiliki minat berkarier pada
+              bidang IT Technical Support, IT Support, Administrasi, dan Pengelolaan Sistem Informasi.
+            </p>
+            <p>
+              Berpengalaman sebagai IT Support di KPU Kota Mojokerto dalam pengelolaan website,
+              pengembangan sistem administrasi berbasis web, dokumentasi digital, serta dukungan
+              operasional teknologi informasi. Memiliki kemampuan troubleshooting perangkat keras
+              dan lunak, instalasi software, administrasi data, hingga dasar jaringan komputer.
+            </p>
+            <p>
+              Dikenal sebagai pribadi yang <strong>teliti, cepat beradaptasi, komunikatif</strong>,
+              dan mampu bekerja secara individu maupun tim.
+            </p>
+
+            <ul class="about-info">
+              <li><i class="fa-solid fa-location-dot"></i> Mojokerto, Jawa Timur</li>
+              <li><i class="fa-solid fa-envelope"></i> albar2569@gmail.com</li>
+              <li><i class="fa-solid fa-graduation-cap"></i> UIN Malang — Informatika</li>
+              <li><i class="fa-solid fa-award"></i> IPK 3.62 / 4.00</li>
+            </ul>
+          </div>
+
+          <div class="about-side" data-aos="fade-left">
+            <div class="glass-card timeline-card">
+              <h3 class="card-title"><i class="fa-solid fa-graduation-cap"></i> Pendidikan</h3>
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div>
+                  <h4>S1 Teknik Informatika</h4>
+                  <p>UIN Maulana Malik Ibrahim Malang</p>
+                  <span class="edu-meta">2021 — 2026 · IPK 3.62</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated statistics -->
+        <div class="stats-grid" data-aos="fade-up">
+          <div class="glass-card stat">
+            <div class="stat-num"><span class="counter" data-target="3.62" data-decimals="2">0</span></div>
+            <p class="stat-label">IPK / 4.00</p>
+          </div>
+          <div class="glass-card stat">
+            <div class="stat-num"><span class="counter" data-target="6">0</span>+</div>
+            <p class="stat-label">Projects</p>
+          </div>
+          <div class="glass-card stat">
+            <div class="stat-num"><span class="counter" data-target="4">0</span></div>
+            <p class="stat-label">Sertifikasi</p>
+          </div>
+          <div class="glass-card stat">
+            <div class="stat-num"><span class="counter" data-target="2">0</span></div>
+            <p class="stat-label">Publikasi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">02 — Experience</span>
+          <h2 class="section-title">Pengalaman <span class="gradient-text">Kerja</span></h2>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"><i class="fa-solid fa-headset"></i></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-top">
+                <div>
+                  <h3>IT Support</h3>
+                  <p class="timeline-org">Komisi Pemilihan Umum Kota Mojokerto</p>
+                </div>
+                <span class="timeline-date">Jul 2024 — Agu 2024</span>
+              </div>
+              <p class="timeline-desc">
+                Mendukung operasional IT dengan pengelolaan website instansi, dokumentasi digital, serta
+                penyediaan media publikasi. Mengembangkan aplikasi administrasi surat-menyurat berbasis web
+                untuk membuat proses pencatatan dan pengelolaan surat lebih terstruktur, serta membantu
+                pengguna menyelesaikan kebutuhan teknis lintas divisi.
+              </p>
+              <div class="tech-badges">
+                <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>CSS</span>
+                <span>Website Management</span><span>Technical Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">03 — Skills</span>
+          <h2 class="section-title">Keahlian <span class="gradient-text">Teknis</span></h2>
+        </header>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-group" data-aos="fade-up">
+            <h3 class="card-title"><i class="fa-solid fa-code"></i> Programming</h3>
+            <div class="bar" data-level="80"><span>HTML</span><small>80%</small><i></i></div>
+            <div class="bar" data-level="80"><span>CSS</span><small>80%</small><i></i></div>
+            <div class="bar" data-level="75"><span>JavaScript</span><small>75%</small><i></i></div>
+            <div class="bar" data-level="78"><span>PHP</span><small>78%</small><i></i></div>
+            <div class="bar" data-level="70"><span>Python</span><small>70%</small><i></i></div>
+            <div class="bar" data-level="68"><span>Laravel</span><small>68%</small><i></i></div>
+            <div class="bar" data-level="60"><span>Flutter</span><small>60%</small><i></i></div>
+          </div>
+
+          <div class="glass-card skill-group" data-aos="fade-up" data-aos-delay="80">
+            <h3 class="card-title"><i class="fa-solid fa-database"></i> Database</h3>
+            <div class="bar" data-level="80"><span>MySQL</span><small>80%</small><i></i></div>
+            <div class="bar" data-level="75"><span>Database Management</span><small>75%</small><i></i></div>
+            <h3 class="card-title mt"><i class="fa-solid fa-screwdriver-wrench"></i> Technical</h3>
+            <div class="bar" data-level="88"><span>IT Support</span><small>88%</small><i></i></div>
+            <div class="bar" data-level="82"><span>Hardware Troubleshooting</span><small>82%</small><i></i></div>
+            <div class="bar" data-level="85"><span>Software Installation</span><small>85%</small><i></i></div>
+            <div class="bar" data-level="70"><span>Networking</span><small>70%</small><i></i></div>
+          </div>
+
+          <div class="glass-card skill-group" data-aos="fade-up" data-aos-delay="160">
+            <h3 class="card-title"><i class="fa-solid fa-desktop"></i> Systems &amp; Tools</h3>
+            <div class="bar" data-level="85"><span>Windows / Linux / macOS</span><small>85%</small><i></i></div>
+            <div class="bar" data-level="88"><span>Microsoft Office</span><small>88%</small><i></i></div>
+            <h3 class="card-title mt"><i class="fa-solid fa-users"></i> Soft Skills</h3>
+            <div class="bar" data-level="88"><span>Communication</span><small>88%</small><i></i></div>
+            <div class="bar" data-level="85"><span>Problem Solving</span><small>85%</small><i></i></div>
+            <div class="bar" data-level="90"><span>Adaptability</span><small>90%</small><i></i></div>
+            <div class="bar" data-level="88"><span>Teamwork</span><small>88%</small><i></i></div>
+            <div class="bar" data-level="82"><span>Time Management</span><small>82%</small><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">04 — Projects</span>
+          <h2 class="section-title">Proyek <span class="gradient-text">Pilihan</span></h2>
+        </header>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- cards injected/rendered below -->
+          <article class="glass-card project-card tilt" data-aos="fade-up">
+            <div class="project-img"><img src="images/project-surat.png" alt="Website Administrasi Surat" loading="lazy" width="640" height="400" /></div>
+            <div class="project-body">
+              <h3>Website Administrasi Surat</h3>
+              <p>Aplikasi pengelolaan surat-menyurat berbasis web untuk pencatatan dan arsip digital yang terstruktur.</p>
+              <div class="tech-badges"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>CSS</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Preview</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt" data-aos="fade-up" data-aos-delay="60">
+            <div class="project-img"><img src="images/project-lda.png" alt="Topic Mining LDA" loading="lazy" width="640" height="400" /></div>
+            <div class="project-body">
+              <h3>Topic Mining LDA</h3>
+              <p>Pemetaan topik skripsi mahasiswa berbasis Latent Dirichlet Allocation dengan evaluasi Coherence Score.</p>
+              <div class="tech-badges"><span>Python</span><span>Machine Learning</span><span>NLP</span><span>Scikit-Learn</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Preview</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt" data-aos="fade-up" data-aos-delay="120">
+            <div class="project-img"><img src="images/project-portfolio.png" alt="Portfolio Website" loading="lazy" width="640" height="400" /></div>
+            <div class="project-body">
+              <h3>Portfolio Website</h3>
+              <p>Website portfolio pribadi dengan desain modern glassmorphism, animasi halus, dan fully responsive.</p>
+              <div class="tech-badges"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Preview</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt" data-aos="fade-up">
+            <div class="project-img"><img src="images/project-flutter.png" alt="Flutter Food App" loading="lazy" width="640" height="400" /></div>
+            <div class="project-body">
+              <h3>Flutter Food App</h3>
+              <p>Aplikasi pemesanan makanan mobile dengan autentikasi dan data realtime menggunakan Firebase.</p>
+              <div class="tech-badges"><span>Flutter</span><span>Firebase</span><span>Dart</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Preview</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt" data-aos="fade-up" data-aos-delay="60">
+            <div class="project-img"><img src="images/project-dashboard.png" alt="Dashboard Data" loading="lazy" width="640" height="400" /></div>
+            <div class="project-body">
+              <h3>Dashboard Data</h3>
+              <p>Dashboard visualisasi data interaktif dengan grafik dan KPI untuk analisis dan pengambilan keputusan.</p>
+              <div class="tech-badges"><span>Python</span><span>Data Analysis</span><span>Charts</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Preview</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt" data-aos="fade-up" data-aos-delay="120">
+            <div class="project-img"><img src="images/project-company.png" alt="Website Company Profile" loading="lazy" width="640" height="400" /></div>
+            <div class="project-body">
+              <h3>Website Company Profile</h3>
+              <p>Landing page company profile modern dan elegan untuk memperkenalkan layanan dan produk bisnis.</p>
+              <div class="tech-badges"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Preview</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section class="section" id="publications">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">05 — Publications</span>
+          <h2 class="section-title">Publikasi <span class="gradient-text">Ilmiah</span></h2>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"><i class="fa-solid fa-book-open"></i></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-top">
+                <div>
+                  <h3>Pemetaan Topik Skripsi Berbasis Topic Mining (LDA)</h3>
+                  <p class="timeline-org">ResearchGate</p>
+                </div>
+                <span class="timeline-date">2026</span>
+              </div>
+              <p class="timeline-desc">
+                Publikasi skripsi mengenai pemetaan topik skripsi mahasiswa menggunakan Latent Dirichlet
+                Allocation — mencakup preprocessing teks, pemodelan topik, evaluasi Coherence Score, dan
+                visualisasi tren penelitian.
+              </p>
+              <div class="tech-badges"><span>LDA</span><span>NLP</span><span>Data Mining</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline-marker"><i class="fa-solid fa-file-lines"></i></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-top">
+                <div>
+                  <h3>Systematic Literature Review Metode Topic Mining</h3>
+                  <p class="timeline-org">Jurnal ILKOMNIKA</p>
+                </div>
+                <span class="timeline-date">2025</span>
+              </div>
+              <p class="timeline-desc">
+                Artikel ilmiah yang mengidentifikasi dan mengklasifikasi berbagai metode Topic Mining
+                menggunakan pendekatan SLR dengan kerangka PRISMA, menganalisis puluhan publikasi untuk
+                mengevaluasi perkembangan metode di bidang data mining dan NLP.
+              </p>
+              <div class="tech-badges"><span>SLR</span><span>PRISMA</span><span>Topic Mining</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">06 — Certifications</span>
+          <h2 class="section-title">Sertifikasi &amp; <span class="gradient-text">Pelatihan</span></h2>
+        </header>
+
+        <div class="cert-grid">
+          <div class="glass-card cert-card" data-aos="zoom-in">
+            <div class="cert-icon"><i class="fa-solid fa-language"></i></div>
+            <h3>English Proficiency Test</h3>
+            <p>High Intermediate</p>
+            <span class="cert-meta">PPB UIN Malang · 2026</span>
+          </div>
+          <div class="glass-card cert-card" data-aos="zoom-in" data-aos-delay="60">
+            <div class="cert-icon"><i class="fa-solid fa-language"></i></div>
+            <h3>Arabic Proficiency Test</h3>
+            <p>Language Proficiency</p>
+            <span class="cert-meta">PPB UIN Malang · 2026</span>
+          </div>
+          <div class="glass-card cert-card" data-aos="zoom-in" data-aos-delay="120">
+            <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Web Development Series 16.0</h3>
+            <p>TIK — Web Development</p>
+            <span class="cert-meta">Dibimbing · 2026</span>
+          </div>
+          <div class="glass-card cert-card" data-aos="zoom-in" data-aos-delay="180">
+            <div class="cert-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Data Analytics</h3>
+            <p>TIK — Data Analytics</p>
+            <span class="cert-meta">RevoU · 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <span class="section-tag">07 — Contact</span>
+          <h2 class="section-title">Mari <span class="gradient-text">Terhubung</span></h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info" data-aos="fade-right">
+            <h3 class="card-title">Informasi Kontak</h3>
+            <ul class="contact-list">
+              <li><a href="mailto:albar2569@gmail.com"><i class="fa-solid fa-envelope"></i> albar2569@gmail.com</a></li>
+              <li><a href="tel:+62895336357120"><i class="fa-solid fa-phone"></i> 0895-3363-57120</a></li>
+              <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+              <li><a href="https://github.com/" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></li>
+              <li><a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Portfolio</a></li>
+              <li><span><i class="fa-solid fa-location-dot"></i> Mojokerto, Jawa Timur, Indonesia</span></li>
+            </ul>
+            <div class="contact-cta">
+              <a href="documents/CV-Ahmad-Arsha-Albar.pdf" download class="btn btn-primary btn-sm"><i class="fa-solid fa-download"></i> Download CV</a>
+              <a href="mailto:albar2569@gmail.com" class="btn btn-outline btn-sm"><i class="fa-solid fa-paper-plane"></i> Hire Me</a>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form" data-aos="fade-left" id="contactForm">
+            <h3 class="card-title">Kirim Pesan</h3>
+            <div class="field">
+              <label for="cf-name">Nama</label>
+              <input type="text" id="cf-name" name="name" required placeholder="Nama Anda" />
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" required placeholder="email@contoh.com" />
+            </div>
+            <div class="field">
+              <label for="cf-msg">Pesan</label>
+              <textarea id="cf-msg" name="message" rows="4" required placeholder="Tulis pesan Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Email</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="nav-logo">Arsha<span>.</span></a>
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:albar2569@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Ahmad Arsha Albar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
